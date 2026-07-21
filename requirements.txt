@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.1
+Pillow==11.1.0
+opencv-python-headless==4.11.0.86
+numpy==2.2.1
+rembg==2.0.61
+onnxruntime==1.20.1
+redis==5.2.1
+celery==5.4.0
+httpx==0.28.1
+# Optional: PDF -> image conversion
+pymupdf==1.25.2
